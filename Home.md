@@ -1,6 +1,8 @@
 # Mini USB charger / Altimeter
 **A little thermo/altimeter and 500mA USB charger wrapped into one. PCB fabbed, circuit tested. .INO code added. Works a treat!**
 
+![Amini USB charger / Altimeter](http://www.bernebeer.nl/wp-content/uploads/2015/01/gadget.gif)
+
 ## Hardware:
 * ATMEGA328P-AU
 * MCP73831 LITHIUM CHARGER
